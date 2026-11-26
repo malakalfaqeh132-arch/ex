@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#201812">
+  <meta name="description" content="محمصة مزاج — قهوة مختصة، حبوب طازجة ومشروبات صنعت بمزاج.">
+  <title>مِزاج | قهوتك على كيفك</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="topbar"><span>☕</span> قهوتك المفضلة صارت أقرب — توصيل مجاني للطلبات فوق 150 ر.س</div>
+
+  <header class="header">
+    <a class="logo" href="#home" aria-label="مزاج الرئيسية">
+      <span class="logo-icon">M</span>
+      <span class="logo-type"><b>مِــزاج</b><small>COFFEE ROASTERS</small></span>
+    </a>
+    <nav class="nav" aria-label="التنقل الرئيسي">
+      <a href="#home" class="nav-link active">الرئيسية</a>
+      <a href="#menu" class="nav-link">قائمتنا</a>
+      <a href="#story" class="nav-link">حكاية مزاج</a>
+      <a href="#visit" class="nav-link">زورونا</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-button" id="searchToggle" aria-label="بحث">⌕</button>
+      <button class="cart-button" id="cartOpen">سلة الطلب <span id="cartCount">0</span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-text">
+        <span class="kicker"><i></i> قهوة مختصة.. بتفاصيل مختلفة</span>
+        <h1>كل رشفة<br>لها <em>مِزاج.</em></h1>
+        <p>من حبوب مختارة بعناية إلى كوب يضبط يومك. اكتشف نكهاتنا واستمتع بلحظتك المفضلة.</p>
+        <div class="hero-buttons">
+          <a class="btn btn-primary" href="#menu">اكتشف القائمة <span>←</span></a>
+          <a class="btn btn-ghost" href="#story">حكايتنا <span>↙</span></a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>100%</strong><small>حبوب مختارة</small></div>
+          <span class="stat-line"></span>
+          <div><strong>24/7</strong><small>مزاج القهوة</small></div>
+          <span class="stat-line"></span>
+          <div><strong>+12</strong><small>نكهة مميزة</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-photo">
+          <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?auto=format&fit=crop&w=1400&q=90" alt="فنجان قهوة مختصة على طاولة مقهى">
+        </div>
+        <div class="photo-label"><span>01 / 03</span><b>لحظتك.. على مهل</b></div>
+        <div class="round-stamp"><span>ROASTED<br>WITH LOVE</span><b>✳</b></div>
+        <div class="coffee-bean bean-one">✦</div><div class="coffee-bean bean-two">✧</div>
+      </div>
+      <div class="hero-bottom">SPECIALTY COFFEE <span>✳</span> GOOD MOOD ONLY</div>
+    </section>
+
+    <section class="ticker" aria-label="عبارة ترحيبية"><div>GOOD COFFEE, GOOD MOOD <span>✳</span> قهوتك.. لحظتك.. مزاجك <span>✳</span> FRESHLY ROASTED <span>✳</span> قهوتك.. لحظتك.. مزاجك <span>✳</span></div></section>
+
+    <section class="menu-section section" id="menu">
+      <div class="section-head">
+        <div><span class="eyebrow">اختر مزاجك اليوم</span><h2>من قائمتنا <em>بحب.</em></h2></div>
+        <p>مشروبات وحبوب قهوة مختارة<br>لتفاصيل يوم ألذ.</p>
+      </div>
+      <div class="filters" role="group" aria-label="تصنيف المنتجات">
+        <button class="filter active" data-filter="all">الكل</button>
+        <button class="filter" data-filter="hot">قهوة ساخنة</button>
+        <button class="filter" data-filter="cold">قهوة باردة</button>
+        <button class="filter" data-filter="beans">حبوب القهوة</button>
+      </div>
+      <div class="products" id="products">
+        <article class="product" data-category="hot">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=850&q=85" alt="كوب لاتيه"><span class="product-badge">الأكثر طلباً</span><button class="add-btn" data-id="1" aria-label="إضافة لاتيه إلى السلة">+</button></div>
+          <div class="product-meta"><div><h3>لاتيه مزاج</h3><p>إسبريسو · حليب مخملي</p></div><strong>22 <small>ر.س</small></strong></div>
+        </article>
+        <article class="product" data-category="cold">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=850&q=85" alt="آيس لاتيه"><button class="add-btn" data-id="2" aria-label="إضافة آيس لاتيه إلى السلة">+</button></div>
+          <div class="product-meta"><div><h3>آيس لاتيه</h3><p>بارد ومنعش.. بكل مزاج</p></div><strong>24 <small>ر.س</small></strong></div>
+        </article>
+        <article class="product" data-category="hot">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?auto=format&fit=crop&w=850&q=85" alt="قهوة مقطرة"><button class="add-btn" data-id="3" aria-label="إضافة V60 إلى السلة">+</button></div>
+          <div class="product-meta"><div><h3>V60 اليوم</h3><p>إيحاءات فاكهية · تحضير يدوي</p></div><strong>19 <small>ر.س</small></strong></div>
+        </article>
+        <article class="product" data-category="beans">
+          <div class="product-img"><img src="https://images.unsplash.com/photo-1559525839-b184a4d698c7?auto=format&fit=crop&w=850&q=85" alt="حبوب قهوة محمصة"><span class="product-badge badge-gold">تحميص طازج</span><button class="add-btn" data-id="4" aria-label="إضافة حبوب إثيوبيا إلى السلة">+</button></div>
+          <div class="product-meta"><div><h3>حبوب إثيوبيا</h3><p>250 جم · نكهات التوت والزهور</p></div><strong>58 <small>ر.س</small></strong></div>
+        </article>
+      </div>
+      <div class="menu-bottom"><span>صُنعت بحب.. وقدّمت بمزاج</span><a href="#visit">اكتشف أقرب فرع <b>←</b></a></div>
+    </section>
+
+    <section class="feature" id="story">
+      <div class="feature-image"><img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1300&q=90" alt="تحضير القهوة المختصة"></div>
+      <div class="feature-copy">
+        <span class="eyebrow">حكاية تبدأ من الحبة</span>
+        <h2>مو بس قهوة،<br><em>هذا وقتك.</em></h2>
+        <p>في مِزاج نؤمن أن القهوة أكثر من مشروب. هي بداية هادئة، واستراحة تستحقها، وتفاصيل صغيرة تغيّر يومك. نختار حبوبنا بعناية ونحمّصها لتصل إليك بأفضل نكهة.</p>
+        <a class="btn btn-light" href="#visit">تعرف علينا <span>←</span></a>
+        <div class="feature-signature">مِزاج <small>COFFEE WITH CHARACTER</small></div>
+      </div>
+    </section>
+
+    <section class="quote-section">
+      <span class="quote-mark">“</span>
+      <p>بعض اللحظات ما تحتاج كلام..<br>تحتاج فنجان قهوة وبس.</p>
+      <span class="quote-caption">TAKE A SIP. TAKE A MOMENT.</span>
+    </section>
+
+    <section class="visit section" id="visit">
+      <div class="visit-card">
+        <div><span class="eyebrow">ننتظرك بكل حب</span><h2>خلّنا نضبط<br> <em>مزاجك.</em></h2><p>مرّ علينا وخذ قهوتك المفضلة، أو اطلبها لتوصلك وين ما كنت.</p><a class="btn btn-primary" href="https://wa.me/" target="_blank" rel="noopener">اطلب عبر واتساب <span>↗</span></a></div>
+        <div class="visit-details"><div><span>⌖</span><p><b>موقعنا</b><small>أضف عنوان فرعك هنا — الرياض</small></p></div><div><span>◷</span><p><b>أوقات العمل</b><small>يومياً · 7 صباحاً – 12 منتصف الليل</small></p></div><div><span>◎</span><p><b>تابعنا</b><small>@MIZAJ.COFFEE</small></p></div></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="logo footer-logo" href="#home"><span class="logo-icon">M</span><span class="logo-type"><b>مِــزاج</b><small>COFFEE ROASTERS</small></span></a>
+    <p>كل رشفة.. حكاية مزاج.</p><span>© 2026 مِزاج — جميع الحقوق محفوظة</span>
+  </footer>
+
+  <div class="search-bar" id="searchBar"><input id="searchInput" type="search" placeholder="ابحث عن مشروبك المفضل..."><button id="searchClose" aria-label="إغلاق البحث">×</button></div>
+
+  <aside class="cart-drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-head"><h2>سلة مزاجك</h2><button id="cartClose" aria-label="إغلاق السلة">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty">سلتك تنتظر أول اختيار ☕</p></div>
+    <div class="drawer-foot"><div><span>الإجمالي</span><b id="cartTotal">0 ر.س</b></div><button class="btn btn-primary checkout" id="checkout" disabled>تأكيد الطلب <span>←</span></button></div>
+  </aside>
+  <div class="shade" id="shade"></div>
+</body>
+</html>
